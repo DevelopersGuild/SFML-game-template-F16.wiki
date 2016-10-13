@@ -7,13 +7,13 @@ Edit: Ye Eun Myung
 • Good coding manner
  
 #￼￼￼￼￼￼￼￼￼￼￼￼WHAT TO EXPECT
-￼1) Typical format
-2) If
-3) Comparison
-4) Loops
-5) Function
-6) Array
-8) How to comment and describe function
+￼1) Typical format 
+2) If 
+3) Comparison 
+4) Loops 
+5) Function 
+6) Array 
+7) How to comment and describe function 
   
 #You already know C++? Then Try Challenge Questions!
 ￼￼￼￼￼￼￼￼￼￼￼￼CHALLENGE 1: ROCK PAPER SCISSORS
@@ -116,7 +116,7 @@ CHALLENGE 2: KENO GAME
 • First element in array is `doubleArr[0]`
  
  
-￼￼￼￼￼￼￼￼￼￼￼￼#COMMENT – A VITAL CODING MANNER
+# COMMENT – A VITAL CODING MANNER
 • Parameter: string &myString, double value, ...
 • Return: none, double, string, ....
 • Precondition: condition that must be satisfied before reaching this function so that this function can perform successfully
