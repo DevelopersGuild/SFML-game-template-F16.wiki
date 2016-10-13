@@ -43,27 +43,29 @@ CHALLENGE 2: KENO GAME
  statement;'
  
 #￼￼￼￼￼￼￼￼￼￼￼￼COMP ARISON
- > 
- <
- || 
- >= 
- <= 
- == 
- !=
- &&
- !
+ `>`
+ `<`
+ `||`
+ `>=`
+ `<=`
+ `==`
+ `!=`
+ `&&`
+ `!`
  
 ￼￼￼￼￼￼￼￼￼￼￼￼- How do you evaluate these 2 expression in C++?
  5< x <40
+ 
  x< 5 and x>40
 
 - Answers:
- `if(x>=5 && x<=40) expression = 1;
- else
- expression = 0;
- if(x<5 ||x>40) expression = 1;
- else
- expression = 2;`
+     `if(x>=5 && x<=40) expression = 1;
+     else
+     expression = 0;'
+ 
+     'if(x<5 ||x>40) expression = 1;
+     else
+     expression = 2;`
  
 #Loops
 ￼￼￼￼￼￼￼￼￼￼￼￼• while loop
@@ -112,6 +114,7 @@ CHALLENGE 2: KENO GAME
 #￼￼￼￼￼￼￼￼￼￼￼￼ARRAY
 •Syntax: `typeOfValue arrayName [arraySize]` • Ex: `double doubArr [10]`
 • First element in array is `doubleArr[0]`
+ 
  
 ￼￼￼￼￼￼￼￼￼￼￼￼#COMMENT – A VITAL CODING MANNER
 • Parameter: string &myString, double value, ...
