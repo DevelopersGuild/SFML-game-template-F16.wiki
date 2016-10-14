@@ -44,19 +44,18 @@ CHALLENGE 2: KENO GAME
 • Compare first and second step to see how many number are the same • If there are more than 7 number, they win
 
 #TYPICAL FORMAT
-￼￼￼￼￼￼￼￼￼￼￼￼`#include <library> using namespace ; 
- int main (){
- return 0; 
- }`
-
+	#include <library> 
+	using namespace___;
+	int main() {
+		return 0;
+	}
 #if statements
-￼￼￼￼￼￼￼￼￼￼￼￼'if (expression ) // x < 5 statement; //do something
- else if (expression 2) statement;
- else if (expression 3) statement;
- .
- . else
- statement;'
- 
+	if (expression) // x < 5 statement; //do something
+	else if (expression 2) statement;	
+	else if (expression 3) statement;
+	.
+	. else
+	statement;
 #￼￼￼￼￼￼￼￼￼￼￼￼COMPARISON
  `>`
  `<`
@@ -74,13 +73,16 @@ CHALLENGE 2: KENO GAME
  x< 5 and x>40
 
 - Answers:
-     `if(x>=5 && x<=40) expression = 1;
-     else
-     expression = 0;'
- 
-     'if(x<5 ||x>40) expression = 1;
-     else
-     expression = 2;`
+	if(x >= 5 && x <= 40) 
+		expression = 1;
+	else
+		 expression = 0;
+
+
+	if(x<5 ||x>40) 
+		expression = 1;
+	 else
+	 expression = 2;
  
 #Loops
 ￼￼￼￼￼￼￼￼￼￼￼￼• while loop
@@ -88,37 +90,47 @@ CHALLENGE 2: KENO GAME
 • Nested for loop
  
 ￼￼￼￼￼￼￼￼￼￼￼￼##WHILE LOOP
-'while ( expression ) 
- { command 1; command2; command3;
- ... }'
+	while ( expression ) 
+	{ 
+		command 1; 
+		command2; 
+		command3;
+	... }
 ￼￼￼￼￼￼￼￼￼￼￼￼- WHAT IS THE DANGER OF WHILE LOOP Infinite loop. Fix?
  Stopping condition
  
 ##for loop
-￼￼￼￼￼￼￼￼￼￼￼￼`for (init; test ; update){ command1;
- command2; ...;
- }
-  
- for (int counter = 0; counter < size; counter++) {
- command1; command2; ...;
- }`
+	for (init; test; update) {
+		command1;
+		command2; 
+		...;
+	}
+
+	for (int counter = 0; counter < size; counter++) {
+		command1; 
+		command2; 
+		...;
+	}
  
 #FUNCTION
-￼￼￼￼￼￼￼￼￼￼￼￼`typeOfReturn functionName (para1, para2, para3){
- Command1;
- Command2;
- Command3;}`
+	typeOfReturn functionName(para1, para2, para3) {
+		Command1;
+		Command2;
+		Command3;
+	}
  
 ##Example
- `￼￼￼￼￼￼￼￼void getInput (double &input){
- cout <<“Enter your input”; cin >>input;
- }
- 
- double getInput ( ){
- double local;
- cout <<“Enter your input”; cin >>local;
- return local;
- }'
+	void getInput(double &input) {
+		cout << “Enter your input”; 
+		cin >> input;
+	}
+
+	double getInput() {
+		double local;
+		cout << “Enter your input”;
+		cin >> local;
+		return local;
+	}
  
 ￼￼￼￼￼￼￼￼￼￼￼￼#REFERENCE PARAMETER
 • Syntax: &variableName
@@ -132,14 +144,21 @@ CHALLENGE 2: KENO GAME
  
  
 # COMMENT – A VITAL CODING MANNER
-• Parameter: string &myString, double value, ...
- 
-• Return: none, double, string, ....
- 
-• Precondition: condition that must be satisfied before reaching this function so that this function can perform successfully
- 
-• Purpose: what it does
+	/********************************************
+	Parameter : string &myString, double value, ...
 
+	Return : none, double, string, ....
+
+	Precondition : condition that must be satisfied before reaching this function so that this function can perform successfully
+
+	Purpose : what it does
+	********************************************/
+	typeOfReturn functionName(para1, para2, para3) {
+		Command1;
+		Command2;
+		Command3;
+	}
+ 
 ##Why comment?
 You want to comment everything you do because you are working as a team! By doing so, other people will have easier time to catch up with your updated code.
  
