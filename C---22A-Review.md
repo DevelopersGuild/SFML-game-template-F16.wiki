@@ -8,24 +8,39 @@ Edit: Ye Eun Myung
  
 #￼￼￼￼￼￼￼￼￼￼￼￼WHAT TO EXPECT
 ￼1) Typical format 
+ 
 2) If 
-3) Comparison 
-4) Loops 
-5) Function 
+ 
+3) Comparison  
+ 
+4) Loops   
+ 
+5) Function  
+ 
 6) Array 
+ 
 7) How to comment and describe function 
+ 
   
 #You already know C++? Then Try Challenge Questions!
 ￼￼￼￼￼￼￼￼￼￼￼￼CHALLENGE 1: ROCK PAPER SCISSORS
-• Level: Easy – intermediate • How to:
+• Level: Easy – intermediate 
+ 
+• How to:
+ 
 • Entertain other people with the classical game “rock – paper – scissors” with a computer. User will choose 1 option (rock/paper/scissors) and computer will randomly throw out 1 option (rock/paper/scissors). Declare the winner.
+ 
 • Ask user if they want to play again. If yes, play again; otherwise, exit program.
  
 CHALLENGE 2: KENO GAME
 ￼￼￼￼￼￼￼￼￼￼￼￼• Level: Hard
+ 
 • How to:
+ 
 • Allow people to choose 15 numbers of their choice
+ 
 • Create 20 numbers randomly, such that no number is repeated.
+ 
 • Compare first and second step to see how many number are the same • If there are more than 7 number, they win
 
 #TYPICAL FORMAT
@@ -42,7 +57,7 @@ CHALLENGE 2: KENO GAME
  . else
  statement;'
  
-#￼￼￼￼￼￼￼￼￼￼￼￼COMP ARISON
+#￼￼￼￼￼￼￼￼￼￼￼￼COMPARISON
  `>`
  `<`
  `||`
@@ -118,6 +133,14 @@ CHALLENGE 2: KENO GAME
  
 # COMMENT – A VITAL CODING MANNER
 • Parameter: string &myString, double value, ...
+ 
 • Return: none, double, string, ....
+ 
 • Precondition: condition that must be satisfied before reaching this function so that this function can perform successfully
+ 
 • Purpose: what it does
+
+##Why comment?
+You want to comment everything you do because you are working as a team! By doing so, other people will have easier time to catch up with your updated code.
+ 
+Also, when you come back to your code long time later, you will still have an idea of what your code was about!
