@@ -9,11 +9,11 @@ Day 1: Introduction / Intro. to SFML / Past projects / What to expect at the end
  
 Day 2: Make sure that you can build and run template in your OS (either VS or XCode) / Quick CIS22A Review Presentation (If requested, then will do this again in the future)
  
-Day 3: (after club day) Introduction / Intro to SFML for new people/ Go over Day1 and some of Day 2 / SFML Shapes / explore / (if time permits continue..) / Texture & Sprites / Moving sprites / Overlapping / explore
+Day 3: (after club day) Introduction / Intro to SFML for new people/ Go over Day1 and some of Day 2 / SFML Shapes / explore
   
-Day 4: Go over rest of Day 3 / explore / (if time permits continue..) / SMFL Text / Clock / explore / Brainstorm for Simple Game Ideas!
+Day 4: Texture & Sprites / Moving sprites / Overlapping / explore
  
-Day 5: (if not finished)Finish Day 4 / Important things to know before making games (Presentation) / Start making your Game Design
+Day 5: SMFL Text / Clock / explore / Brainstorm for Simple Game Ideas! / Important things to know before making games (Presentation) / Start making your Game Design
  
 Day 6: Simple game planning & making groups / Finish Your Game Design
  
