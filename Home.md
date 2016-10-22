@@ -11,11 +11,11 @@ Day 2: Make sure that you can build and run template in your OS (either VS or XC
  
 Day 3: (after club day) Introduction / Intro to SFML for new people/ Go over Day1 and some of Day 2 / SFML Shapes / explore
   
-Day 4: Texture & Sprites / Moving sprites / Overlapping / explore
+Day 4: Github workshop / Texture & Sprites / explore
  
-Day 5: SMFL Text / Clock / explore / Brainstorm for Simple Game Ideas! / Important things to know before making games (Presentation) / Start making your Game Design
+Day 5: Moving sprites / Overlapping / explore / SMFL Text / Clock / explore / Brainstorm for Simple Game Ideas! / Simple game planning & making groups 
  
-Day 6: Simple game planning & making groups / Finish Your Game Design
+Day 6: Important things to know before making games (Presentation) / Finish Your Game Design
  
 Day 7: None (Small groups making their own simple games)
  
