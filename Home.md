@@ -13,11 +13,11 @@ Day 3: (after club day) Introduction / Intro to SFML for new people/ Go over Day
   
 Day 4: Github workshop / Texture & Sprites / explore
  
-Day 5: Moving sprites / Overlapping / explore / SMFL Text / Clock / explore / Brainstorm for Simple Game Ideas! / Simple game planning & making groups 
+Day 5: Moving sprites / explore/ Brainstorm for Simple Game Ideas! 
  
-Day 6: Important things to know before making games (Presentation) / Finish Your Game Design
+Day 6: Overlapping / SFML Text / SFML Clock / explore / Simple game planning & making groups / Finish Your Simple Game Design
  
-Day 7: None (Small groups making their own simple games)
+Day 7: Veterans Day (Small groups making their own simple games)
  
 Day 8: None (Small groups making their own simple games)
  
