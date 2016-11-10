@@ -15,9 +15,10 @@ Day 4: Github workshop / Texture & Sprites / explore
  
 Day 5: Moving sprites / explore/ Brainstorm for Simple Game Ideas! 
  
-Day 6: Overlapping / SFML Text / SFML Clock / explore / Simple game planning & making groups / Finish Your Simple Game Design
+Day 6: Overlapping / SFML Text / explore / Simple game planning & making groups / Finish Your Simple Game Design
  
-Day 7: Veterans Day (Small groups making their own simple games)
+Day 7: Veterans Day (Small groups making their own simple games) 
+       Meeting @ hacker.dojo / SFML Clock / Creating new repo
  
 Day 8: None (Small groups making their own simple games)
  
